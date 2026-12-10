@@ -32,6 +32,9 @@ A Machine Learning web application that predicts Iris flower species using the G
 7. Model Saving using Joblib
 8. Deployment using Streamlit
 
+
+## Application link : https://iris-flower-classification-naivebayes.streamlit.app/
+
 ## 🚀 Run Locally
 
 ```bash
